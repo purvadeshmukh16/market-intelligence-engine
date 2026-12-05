@@ -1,6 +1,6 @@
 ticker,data_points,same_day_news_corr,same_day_p_value,lagged_news_corr,lagged_p_value,social_sentiment_corr,combined_corr,interpretation,signal_strength
-AAPL,3651,0.028,0.0937,-0.04,0.0161,0.018,0.032,Weak negative relationship,🟢 Weak signal
-TSLA,3651,0.066,0.0001,-0.006,0.7155,0.013,0.067,Weak negative relationship,⚪ Not statistically significant
-MSFT,3651,0.017,0.3062,0.016,0.33,0.01,0.017,Weak positive relationship,⚪ Not statistically significant
-NVDA,3652,0.051,0.002,-0.019,0.2439,0.02,0.052,Weak negative relationship,⚪ Not statistically significant
-AMZN,3652,0.015,0.364,-0.034,0.0425,0.056,0.046,Weak negative relationship,🟢 Weak signal
+AAPL,3672,0.029,0.0782,-0.039,0.018,0.018,0.033,Weak negative relationship,🟢 Weak signal
+TSLA,3672,0.065,0.0001,-0.008,0.6201,0.014,0.066,Weak negative relationship,⚪ Not statistically significant
+MSFT,3672,0.019,0.2502,0.023,0.1638,0.015,0.021,Weak positive relationship,⚪ Not statistically significant
+NVDA,3673,0.054,0.001,-0.019,0.239,0.023,0.055,Weak negative relationship,⚪ Not statistically significant
+AMZN,3673,0.015,0.3556,-0.033,0.0437,0.055,0.045,Weak negative relationship,🟢 Weak signal
